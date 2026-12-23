@@ -110,3 +110,10 @@ tasks.withType<Test>().configureEach {
     // Optional: write screen captures for visual review, e.g. -Dzoozy.screenshots=/tmp/shots
     System.getProperty("zoozy.screenshots")?.let { systemProperty("zoozy.screenshots", it) }
 }
+
+androidComponents {
+    // UI tests need the debug-only Compose test activity; JVM tests run against the debug variant.
+    beforeVariants(selector().withBuildType("release")) { variant ->
+        (variant as com.android.build.api.variant.HasUnitTestBuilder).enableUnitTest = false
+    }
+}
