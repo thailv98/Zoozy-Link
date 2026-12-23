@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original Zoozy Link mascot: Mochi the cat. Content kept inside the adaptive icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- ears -->
+    <path android:fillColor="#FFE07F3F" android:pathData="M33,52 L36,26 L52,39 Z" />
+    <path android:fillColor="#FFE07F3F" android:pathData="M75,52 L72,26 L56,39 Z" />
+    <path android:fillColor="#FFFFB3C1" android:pathData="M37,47 L38.5,32 L48,40 Z" />
+    <path android:fillColor="#FFFFB3C1" android:pathData="M71,47 L69.5,32 L60,40 Z" />
+    <!-- face shadow + face -->
+    <path android:fillColor="#FFE8935A" android:pathData="M54,58m-22,0a22,20.5 0,1 1,44 0a22,20.5 0,1 1,-44 0" />
+    <path android:fillColor="#FFFFA96B" android:pathData="M54,57m-22,0a22,20 0,1 1,44 0a22,20 0,1 1,-44 0" />
+    <path android:fillColor="#47FFFFFF" android:pathData="M45,45m-8,0a8,3.6 0,1 1,16 0a8,3.6 0,1 1,-16 0" />
+    <!-- forehead stripe -->
+    <path android:fillColor="#FFE07F3F" android:pathData="M51.6,38 h4.8 a2.4,2.4 0,0 1,2.4 2.4 v8.4 a2.4,2.4 0,0 1,-2.4 2.4 h-4.8 a2.4,2.4 0,0 1,-2.4 -2.4 v-8.4 a2.4,2.4 0,0 1,2.4 -2.4z" />
+    <!-- eyes -->
+    <path android:fillColor="#FF3B2A3D" android:pathData="M46.5,56m-3.3,0a3.3,3.7 0,1 1,6.6 0a3.3,3.7 0,1 1,-6.6 0" />
+    <path android:fillColor="#FF3B2A3D" android:pathData="M61.5,56m-3.3,0a3.3,3.7 0,1 1,6.6 0a3.3,3.7 0,1 1,-6.6 0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M45.4,54.6m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M60.4,54.6m-1.2,0a1.2,1.2 0,1 1,2.4 0a1.2,1.2 0,1 1,-2.4 0" />
+    <!-- cheeks -->
+    <path android:fillColor="#8CFF9EB0" android:pathData="M40.5,63m-3.4,0a3.4,3.4 0,1 1,6.8 0a3.4,3.4 0,1 1,-6.8 0" />
+    <path android:fillColor="#8CFF9EB0" android:pathData="M67.5,63m-3.4,0a3.4,3.4 0,1 1,6.8 0a3.4,3.4 0,1 1,-6.8 0" />
+    <!-- muzzle, nose and smile -->
+    <path android:fillColor="#FFFFF3E6" android:pathData="M54,65m-8,0a8,6 0,1 1,16 0a8,6 0,1 1,-16 0" />
+    <path android:fillColor="#FF4A3346" android:pathData="M51.8,61.5 Q54,60.4 56.2,61.5 Q55.4,64 54,64.2 Q52.6,64 51.8,61.5 Z" />
+    <path android:strokeColor="#FF3B2A3D" android:strokeWidth="1.1" android:strokeLineCap="round"
+        android:pathData="M50.6,65.2 Q52.3,67.4 54,65.4 Q55.7,67.4 57.4,65.2" />
+</vector>

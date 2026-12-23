@@ -37,9 +37,12 @@ dependencyResolutionManagement {
 
 rootProject.name = "ZoozyLink"
 
+include(":app")
 include(":core:common")
 include(":core:database")
 include(":core:preferences")
+include(":core:billing")
 include(":core:designsystem")
 include(":core:audio")
 include(":game:engine")
+include(":data")

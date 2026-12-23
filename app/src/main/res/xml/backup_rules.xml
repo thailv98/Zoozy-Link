@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Progress and settings may be backed up; audio cache is regenerated on device. -->
+<full-backup-content>
+    <include domain="database" path="zoozy_link.db" />
+    <include domain="file" path="datastore/" />
+    <exclude domain="file" path="audio_v1/" />
+</full-backup-content>
